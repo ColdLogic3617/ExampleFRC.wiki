@@ -4,6 +4,7 @@
    <li><a href="#VoltageRegulatorModule">Voltage Regulator Module</a></li>
    <li><a href="#roboRIO">RoboRIO</a></li>
    <li><a href="#rsl">Robot Signal Light</a></li>
+   <li><a href="https://github.com/ColdLogic3617/ExampleFRC/wiki/Pneumatics-(diagrams)">Pneumatics</a></li>
 </ul>
 <hr>
 <img src="https://www.chiefdelphi.com/uploads/default/original/3X/5/c/5c9037bbfb8bf6c847796320417f68c02262fb1a.jpeg">
