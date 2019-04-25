@@ -1,3 +1,4 @@
+<hr>
 <h6>Jump to...</h6>
 <ul>
    <li><a href="https://github.com/ColdLogic3617/ExampleFRC/wiki/Chassis-&-Drivetrain-Configurations">Chassis Configurations</a></li>
