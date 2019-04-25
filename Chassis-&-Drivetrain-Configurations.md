@@ -2,7 +2,7 @@
 <ul>
    <li><a href="#standard">Standard (<i>square or rectangle</i>) Chassis</a></li>
    <li><a href="#killough">Killough (<i>round or triangle</i>) Chassis</a></li>
-   <li><a href="">Wiring</a></li>
+   <li><a href="https://github.com/ColdLogic3617/ExampleFRC/wiki/Wiring-the-FRC-Control-System">Wiring</a></li>
    <li><a href="https://github.com/ColdLogic3617/ExampleFRC/tree/master/Drive%20Code">Drive Programming</a></li>
 </ul>
 <hr>
